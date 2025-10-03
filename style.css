@@ -1,0 +1,75 @@
+:root {
+    --color-centeno: #ebc43a;
+    --color-centeno-dark: #d1a92f;
+    --color-verde: #97b97c;
+    --color-verde-dark: #70915b;
+}
+
+.titulo-centeno {
+    color: var(--color-centeno);
+    font-weight: bold;
+}
+
+.bg-centeno {
+    background-color: var(--color-centeno) !important;
+}
+
+.bg-verde {
+    background-color: var(--color-verde) !important;
+}
+
+.text-verde {
+    color: var(--color-verde-dark) !important;
+}
+
+.btn-verde {
+    background-color: var(--color-verde);
+    border: none;
+    color: #fff;
+    font-weight: bold;
+    padding: 0.5rem;
+    border-radius: 5px;
+}
+
+.btn-verde:hover {
+    background-color: var(--color-verde-dark);
+    color: #fff;
+}
+
+.contenedorCantidad button {
+    width: 25px;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--color-centeno);
+    color: #333;
+}
+
+.contenedorCantidad button:hover {
+    background-color: var(--color-centeno-dark);
+}
+
+.contenedorCantidad input {
+    width: 50px;
+    text-align: center;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.tituloProducto{
+    font-size: 1rem;
+    margin-bottom: 0;
+}
+
+.refProducto {
+    font-size: 0.8rem;
+    color: #666;
+    margin-top: 0;
+}
+
+.lineaCompra {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 5px;
+}
